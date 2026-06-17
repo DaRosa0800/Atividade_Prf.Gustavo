@@ -1,0 +1,328 @@
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #05080d;
+    color: white;
+}
+
+.topo {
+    background-color: #02060a;
+    padding: 15px;
+    text-align: center;
+}
+
+.logo {
+    width: 190px;
+}
+
+.menu {
+    font-family: Arial, Helvetica, sans-serif;
+    margin-top: 15px;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    margin: 12px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.menu a:hover {
+    color: #19bdf2;
+}
+
+.principal {
+    min-height: 470px;
+    text-align: center;
+    padding: 80px 20px;
+    background: linear-gradient(90deg, #03070c, #07304a, #02060a);
+}
+
+.caixa-principal {
+    max-width: 800px;
+    margin: auto;
+}
+
+.principal h1 {
+    font-size: 70px;
+    margin: 0;
+    color: #19bdf2;
+    text-transform: uppercase;
+}
+
+.principal p {
+    font-size: 21px;
+    line-height: 32px;
+}
+
+.faixa-jogo {
+    background: linear-gradient(90deg, #06111c, #0b2033, #06111c);
+    padding: 22px 20px;
+    text-align: center;
+    border-top: 2px solid #123a55;
+    border-bottom: 2px solid #123a55;
+}
+
+.placar-jogo,
+.dados-jogo {
+    display: inline-block;
+    vertical-align: middle;
+}
+
+.placar-jogo {
+    margin-right: 80px;
+}
+
+.placar-jogo span {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.placar-jogo strong {
+    margin: 0 18px;
+    font-size: 22px;
+}
+
+.placar-jogo img {
+    width: 70px;
+    height: 70px;
+    object-fit: contain;
+    vertical-align: middle;
+    margin: 0 10px;
+}
+
+.dados-jogo {
+    text-align: left;
+}
+
+.dados-jogo h2 {
+    color: #19bdf2;
+    font-size: 18px;
+    margin: 0 0 8px 0;
+}
+
+.dados-jogo p {
+    margin: 5px 0;
+    font-weight: bold;
+}
+
+.noticias {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 0 20px;
+    text-align: center;
+}
+
+.noticias h2 {
+    color: #19bdf2;
+    font-size: 36px;
+}
+
+.noticia {
+    display: inline-block;
+    vertical-align: top;
+    width: 265px;
+    height: 385px;
+    margin: 8px;
+    padding: 20px;
+    background-color: #0b2033;
+    border: 2px solid #123a55;
+    border-radius: 6px;
+    text-align: left;
+}
+
+.noticia img {
+    width: 100%;
+    height: 140px;
+    object-fit: cover;
+    border-radius: 5px;
+    background-color: white;
+}
+
+.noticia h3 {
+    color: #19bdf2;
+    min-height: 58px;
+}
+
+.noticia p {
+    line-height: 26px;
+}
+
+.data-noticia {
+    color: #42cffc;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.botoes {
+    margin-top: 35px;
+}
+
+.botoes a,
+.voltar {
+    display: inline-block;
+    background-color: #42cffc;
+    color: black;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 15px 30px;
+    margin: 10px;
+    border-radius: 5px;
+    text-transform: uppercase;
+}
+
+.botoes a:hover,
+.voltar:hover {
+    background-color: white;
+}
+
+.conteudo {
+    font-family: Arial, Helvetica, sans-serif;
+    max-width: 950px;
+    margin: 40px auto;
+    padding: 30px;
+    background: linear-gradient(135deg, #071827, #0b2033);
+    border-left: 6px solid #123a55;
+}
+
+.conteudo h1 {
+    color: #19bdf2;
+    font-size: 42px;
+}
+
+.conteudo p {
+    font-size: 20px;
+    line-height: 32px;
+}
+
+.foto-historia {
+    width: 100%;
+    max-height: 280px;
+    object-fit: cover;
+    border: 2px solid #123a55;
+    border-radius: 6px;
+    margin: 15px 0;
+}
+
+.bloco-historia {
+    margin-top: 25px;
+    padding-top: 20px;
+    border-top: 1px solid #123a55;
+}
+
+.bloco-historia h2 {
+    color: #19bdf2;
+}
+
+.resumo-titulos {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    margin: 25px 0;
+}
+
+.numero {
+    background-color: #06111c;
+    border: 2px solid #123a55;
+    border-radius: 6px;
+    padding: 20px;
+    text-align: center;
+}
+
+.numero h2 {
+    color: #19bdf2;
+    font-size: 38px;
+    margin: 0;
+}
+
+.numero p {
+    margin: 5px 0 0 0;
+}
+
+.categoria {
+    background-color: #06111c;
+    padding: 20px;
+    border: 2px solid #123a55;
+    border-radius: 6px;
+    margin-top: 22px;
+}
+
+.categoria h2 {
+    color: #19bdf2;
+    margin-top: 0;
+}
+
+.item-titulo {
+    display: flex;
+    gap: 18px;
+    margin-top: 18px;
+    padding-top: 18px;
+    border-top: 1px solid #123a55;
+}
+
+.item-titulo img {
+    width: 105px;
+    height: 85px;
+    object-fit: contain;
+    background-color: white;
+    padding: 8px;
+    border-radius: 5px;
+}
+
+.item-titulo .imagem-gauchao {
+    width: 140px;
+    height: 115px;
+    margin-top: 25px;
+}
+
+.item-titulo h3 {
+    margin: 0;
+    color: white;
+}
+
+.item-titulo p {
+    margin: 8px 0 0 0;
+}
+
+.rodape {
+    color: #4d4d4d;
+    background-color: #02060a;
+    text-align: center;
+    padding: 15px;
+}
+
+@media (max-width: 700px) {
+    .menu a {
+        display: block;
+        margin: 10px;
+    }
+
+    .principal h1 {
+        font-size: 45px;
+    }
+
+    .resumo-titulos {
+        grid-template-columns: 1fr;
+    }
+
+    .placar-jogo,
+    .dados-jogo {
+        display: block;
+        text-align: center;
+    }
+
+    .placar-jogo {
+        margin-right: 0;
+        margin-bottom: 18px;
+    }
+
+    .item-titulo {
+        display: block;
+        text-align: center;
+    }
+
+    .item-titulo img {
+        margin-bottom: 12px;
+    }
+}
