@@ -40,6 +40,7 @@ body {
 }
 
 .caixa-principal {
+    font-family:Arial, 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif, sans-serif;
     max-width: 800px;
     margin: auto;
 }
