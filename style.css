@@ -292,38 +292,3 @@ body {
     text-align: center;
     padding: 15px;
 }
-
-@media (max-width: 700px) {
-    .menu a {
-        display: block;
-        margin: 10px;
-    }
-
-    .principal h1 {
-        font-size: 45px;
-    }
-
-    .resumo-titulos {
-        grid-template-columns: 1fr;
-    }
-
-    .placar-jogo,
-    .dados-jogo {
-        display: block;
-        text-align: center;
-    }
-
-    .placar-jogo {
-        margin-right: 0;
-        margin-bottom: 18px;
-    }
-
-    .item-titulo {
-        display: block;
-        text-align: center;
-    }
-
-    .item-titulo img {
-        margin-bottom: 12px;
-    }
-}
